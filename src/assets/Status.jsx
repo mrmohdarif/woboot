@@ -1,4 +1,3 @@
-import filterCamstatus from "../assets/Active_Inactive.svg"
 export const Status = ({ size = '16' }) => (
   <svg
     width={size}
@@ -7,7 +6,7 @@ export const Status = ({ size = '16' }) => (
     viewBox="0 0 16 16"
     fill="currentColor"
     class="size-4"
-    style={{transform:"rotate(45deg)"}}
+    style={{ transform: 'rotate(45deg)' }}
   >
     <path
       fill-rule="evenodd"

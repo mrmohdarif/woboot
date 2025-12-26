@@ -1,6 +1,24 @@
+:root {
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-muted: #7e7e7e;
+
+  --border-light: #e5e7eb;
+  --border-lighter: #f3f4f6;
+
+  --bg-light: #f9fafb;
+  --bg-white: #ffffff;
+
+  --green: #22c55e;
+  --green-soft: #e7f6ef;
+  --red: #ef4444;
+  --orange: #f59e0b;
+  --gray-disabled: #9ca3af;
+}
+
 body {
   font-family: sans-serif;
-  background: #fff;
+  background: var(--bg-white);
   color: #545454;
 }
 
@@ -8,6 +26,9 @@ body {
   padding: 36px;
 }
 
+/* =====================
+   HEADER
+===================== */
 .header {
   display: flex;
   justify-content: space-between;
@@ -20,18 +41,21 @@ body {
 }
 
 .header p {
-  color: #6b7280;
   font-size: 14px;
+  color: var(--text-secondary);
 }
 
+/* =====================
+   SEARCH
+===================== */
 .search-box {
-       display: flex;
-      align-items: center;
-      background: #f9fafb;
-      border-radius: 6px;
-      width: 240px;
-      height: 40px;
-      justify-content: space-around;
+  display: flex;
+    align-items: center;
+  justify-content: space-around;
+    width: 240px;
+    height: 40px;
+  background: var(--bg-light);
+    border-radius: 6px;
 }
 
 .search-box input {
@@ -40,6 +64,9 @@ body {
   outline: none;
 }
 
+/* =====================
+   FILTERS
+===================== */
 .filters {
   display: flex;
   gap: 12px;
@@ -47,109 +74,47 @@ body {
 }
 
 .filter-btn {
-  padding: 4px 8px;
-  border: 1px solid #e5e7eb;
-  border-radius: 4px;
-  background: #fff;
-  height: 32px;
-  width: 148px;
   display: flex;
   align-items: center;
   gap: 5px;
-  color: #6b7280;
+  width: 148px;
+    height: 32px;
+    padding: 4px 8px;
+    background: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: 4px;
   font-size: 14px;
+  color: var(--text-secondary);
 }
 
+/* =====================
+   TABLE
+===================== */
 .camera-table {
   width: 100%;
   border-collapse: collapse;
 }
 
 .camera-table th {
-  text-align: left;
-  font-size: 12px;
-  color: #6b7280;
   padding: 12px;
+    font-size: 12px;
+  text-align: left;
+  color: var(--text-secondary);
 }
 
 .camera-table td {
   padding: 14px 12px;
-  border-top: 1px solid #f3f4f6;
+  border-top: 1px solid var(--border-lighter);
 }
 
-.name-cell {
-  display: flex;
-  gap: 8px;
-  font-size: 14px;
-}
-
-.dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  margin-top: 6px;
-}
-
-.green {
-  background: #22c55e;
-}
-
-.red {
-  background: #ef4444;
-}
-
-.status {
-  padding: 4px 10px;
-  font-size: 12px;
-  border-radius: 6px;
-}
-
-.status.active {
-  background: #e7f6ef;
-  color: #059669;
-}
-
-.status.inactive {
-  background: #f3f4f6;
-  color: #6b7280;
-}
-
-.delete-btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 4px;
-}
-
-.delete-btn:hover svg {
-  stroke: #ef4444;
-  /* red on hover */
-}
-
-
-.health-icons {
-  display: flex;
-  gap: 6px;
-  font-size: 13px;
-  align-items: center;
-}
-
-.health-icons .ok-cloud {
-  color: #343434
-}
-
-.health-icons .ok-server {
-  color: #343434;
-}
-
-.health-icons .disabled {
-  color: #9ca3af;
-}
-
+/* =====================
+   NAME CELL
+===================== */
 .name-cell {
   display: flex;
   gap: 8px;
   align-items: flex-start;
+  font-size: 14px;
 }
 
 .name-text {
@@ -160,52 +125,117 @@ body {
 .camera-name {
   font-size: 14px;
   font-weight: 500;
-  color: #111827;
+  color: var(--text-primary);
 }
 
 .camera-sub {
   font-size: 12px;
-  color: #6b7280;
+  color: var(--text-secondary);
 }
 
-
-.dot.green {
-  background: #22c55e;
-}
-
-.dot.red {
-  background: #ef4444;
-}
-.camEmail{
+.camEmail {
   margin: 0;
-  color: #7E7E7E;
+  color: var(--text-muted);
 }
-.name-Flags{
+
+.name-Flags {
   display: flex;
   gap: 5px;
 }
 
+/* =====================
+   STATUS DOT
+===================== */
+.dot {
+  width: 10px;
+  height: 10px;
+  margin-top: 6px;
+  border-radius: 50%;
+}
 
-/*   */
+.dot.green {
+  background: var(--green);
+}
+
+.dot.red {
+  background: var(--red);
+}
+
+/* =====================
+   STATUS BADGE
+===================== */
+.status {
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+.status.active {
+  background: var(--green-soft);
+  color: #059669;
+}
+
+.status.inactive {
+  background: var(--border-lighter);
+    color: var(--text-secondary);
+}
+
+/* =====================
+   HEALTH ICONS
+===================== */
+.health-icons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.health-icons .ok-cloud,
+.health-icons .ok-server {
+  color: #343434;
+}
+
+.health-icons .disabled {
+  color: var(--gray-disabled);
+}
+
+/* =====================
+   DELETE BUTTON
+===================== */
+.delete-btn {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover svg {
+  stroke: var(--red);
+}
+
+/* =====================
+   GRADES
+===================== */
 .grade-a {
-  border: 2px solid #22c55e;
-  color: #22c55e;
+  border: 2px solid var(--green);
+    color: var(--green);
 }
 
 .grade-b {
-  border: 2px solid #f59e0b;
-  /* used for B & C */
-  color: #f59e0b;
+  border: 2px solid var(--orange);
+    color: var(--orange);
 }
 
 .grade-f {
-  border: 2px solid #ef4444;
-  color: #ef4444;
+  border: 2px solid var(--red);
+    color: var(--red);
 }
-.woboot{
+/* =====================
+   LOGO
+===================== */
+.woboot {
   display: flex;
   justify-content: center;
   align-items: center;
   margin: 24px;
 }
-

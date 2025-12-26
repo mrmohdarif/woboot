@@ -1,34 +1,55 @@
+:root {
+    --border-light: #e5e7eb;
+    --bg-white: #ffffff;
+    --bg-hover: #f3f4f6;
+    --shadow-dropdown: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --font-sm: 13px;
+}
+
+/* =====================
+   FILTER CONTAINER
+===================== */
 .filters {
     display: flex;
     gap: 8px;
 }
 
+/* =====================
+   BUTTON / SELECT TRIGGER
+===================== */
 .filter-btn {
     display: flex;
     align-items: center;
     gap: 6px;
     padding: 6px 10px;
-    font-size: 13px;
-    border: 1px solid #e5e7eb;
+    font-size: var(--font-sm);
+        background: var(--bg-white);
+        border: 1px solid var(--border-light);
     border-radius: 6px;
-    background: #fff;
     cursor: pointer;
 }
 
+/* =====================
+   CUSTOM SELECT
+===================== */
 .custom-select {
     position: relative;
 }
 
+/* =====================
+   DROPDOWN
+===================== */
 .dropdown {
     position: absolute;
     top: 100%;
     left: 0;
-    width: 100%;
-    background: #fff;
-    border: 1px solid #e5e7eb;
+    width: 90%;
+        margin-top: 4px;
+        background: var(--bg-white);
+        border: 1px solid var(--border-light);
     border-radius: 6px;
-    margin-top: 4px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: var(--shadow-dropdown);
+        padding: 7px;
 }
 
 .dropdown li {
@@ -38,5 +59,5 @@
 }
 
 .dropdown li:hover {
-    background: #f3f4f6;
+    background: var(--bg-hover);
 }
