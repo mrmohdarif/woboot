@@ -1,0 +1,43 @@
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 30px;
+    padding: 13px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 13px;
+}
+
+.page-size {
+    border: none;
+    border-radius: 6px;
+    padding: 4px 8px;
+    background: #fff;
+    cursor: pointer;
+    color: #545454;
+
+}
+
+.range {
+    color: #374151;
+    font-size: 12px;
+}
+
+.page-controls {
+    display: flex;
+    gap: 4px;
+}
+
+.page-controls button {
+    border: none;
+    background: transparent;
+    padding: 4px 6px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #6b7280;
+}
+
+.page-controls button:disabled {
+    color: #d1d5db;
+    cursor: not-allowed;
+}

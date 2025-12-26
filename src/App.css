@@ -1,0 +1,211 @@
+body {
+  font-family: sans-serif;
+  background: #fff;
+  color: #545454;
+}
+
+.layout {
+  padding: 36px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.header p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.search-box {
+       display: flex;
+      align-items: center;
+      background: #f9fafb;
+      border-radius: 6px;
+      width: 240px;
+      height: 40px;
+      justify-content: space-around;
+}
+
+.search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.filter-btn {
+  padding: 4px 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  background: #fff;
+  height: 32px;
+  width: 148px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.camera-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.camera-table th {
+  text-align: left;
+  font-size: 12px;
+  color: #6b7280;
+  padding: 12px;
+}
+
+.camera-table td {
+  padding: 14px 12px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.name-cell {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 6px;
+}
+
+.green {
+  background: #22c55e;
+}
+
+.red {
+  background: #ef4444;
+}
+
+.status {
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+.status.active {
+  background: #e7f6ef;
+  color: #059669;
+}
+
+.status.inactive {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.delete-btn:hover svg {
+  stroke: #ef4444;
+  /* red on hover */
+}
+
+
+.health-icons {
+  display: flex;
+  gap: 6px;
+  font-size: 13px;
+  align-items: center;
+}
+
+.health-icons .ok-cloud {
+  color: #343434
+}
+
+.health-icons .ok-server {
+  color: #343434;
+}
+
+.health-icons .disabled {
+  color: #9ca3af;
+}
+
+.name-cell {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.name-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.camera-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.camera-sub {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+
+.dot.green {
+  background: #22c55e;
+}
+
+.dot.red {
+  background: #ef4444;
+}
+.camEmail{
+  margin: 0;
+  color: #7E7E7E;
+}
+.name-Flags{
+  display: flex;
+  gap: 5px;
+}
+
+
+/*   */
+.grade-a {
+  border: 2px solid #22c55e;
+  color: #22c55e;
+}
+
+.grade-b {
+  border: 2px solid #f59e0b;
+  /* used for B & C */
+  color: #f59e0b;
+}
+
+.grade-f {
+  border: 2px solid #ef4444;
+  color: #ef4444;
+}
+.woboot{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 24px;
+}
+
